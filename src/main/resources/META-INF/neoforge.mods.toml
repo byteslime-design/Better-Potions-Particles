@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "better_potions_particles"
+version = "1.0.0"
+displayName = "Better Potions & Particles"
+displayURL = "https://github.com/byteslime-design/Better-Potions-Particles"
+authors = "SlimeByte"
+credits = "Made with Claude (AI by Anthropic)"
+description = '''
+Potions, effects and particles, brought to life. Liquid that really sloshes and drains as you drink, bottles that break into glass and puddles, and a look of its own for every effect. Client side only.
+'''
+enumExtensions = "META-INF/enumextensions.json"
+
+[[dependencies.better_potions_particles]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.better_potions_particles]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "AFTER"
+side = "CLIENT"

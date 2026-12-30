@@ -1,0 +1,13 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/client/model/HumanoidModel$ArmPose",
+      "name": "BETTER_POTIONS_PARTICLES_CHUG",
+      "constructor": "(ZLnet/neoforged/neoforge/client/IArmPoseTransformer;)V",
+      "parameters": {
+        "class": "com/slimebyte/potions/Chug",
+        "field": "POSE"
+      }
+    }
+  ]
+}

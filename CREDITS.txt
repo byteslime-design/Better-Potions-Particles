@@ -1,0 +1,5 @@
+Better Potions & Particles by SlimeByte
+
+Code, textures and models were made with Claude (AI by Anthropic), directed and tested by SlimeByte.
+Runs on NeoForge.
+All textures and models are original. Nothing is copied from other mods or packs.
